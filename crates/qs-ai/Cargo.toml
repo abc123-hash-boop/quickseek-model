@@ -1,0 +1,11 @@
+[package]
+name = "qs-ai"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Local semantic embedding primitives for QuickSeek AI"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"

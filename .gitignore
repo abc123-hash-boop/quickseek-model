@@ -1,0 +1,11 @@
+/target
+/dist
+/node_modules
+/.idea
+/.vscode
+*.db
+*.db-shm
+*.db-wal
+/models/**
+!/models/README.md
+.env
